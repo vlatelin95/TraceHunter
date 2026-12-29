@@ -1,1 +1,86 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1018">
+  <title>TraceHunter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="logo">◈</span>
+        <span>TRACEHUNTER</span>
+      </div>
+      <span class="version">v0.1.0</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">DIGITAL FOOTPRINT INTELLIGENCE</div>
+      <h1>Discover your<br><span>digital footprint.</span></h1>
+      <p>Единая система проверки собственных публичных цифровых следов.</p>
+    </section>
+
+    <section class="scanner">
+      <div class="section-title">
+        <span class="status-dot"></span>
+        SEARCH TERMINAL
+      </div>
+
+      <label for="target">SEARCH TARGET</label>
+      <input id="target" type="text"
+        placeholder="Username, email, phone..."
+        autocomplete="off">
+
+      <label for="searchType">SEARCH CATEGORY</label>
+      <select id="searchType">
+        <option value="auto">Автоматическое определение</option>
+        <option value="username">Username / Никнейм</option>
+        <option value="email">Email / Почта</option>
+        <option value="phone">Phone / Телефон</option>
+        <option value="name">Full name / Имя</option>
+        <option value="url">URL / Ссылка</option>
+      </select>
+
+      <label class="consent">
+        <input type="checkbox" id="ownership">
+        <span>Я проверяю собственные данные или имею разрешение на проверку.</span>
+      </label>
+
+      <button id="searchButton">INITIALIZE SCAN <span>→</span></button>
+
+      <div id="result" class="result" aria-live="polite">
+        <span class="status-dot"></span>
+        SYSTEM READY — WAITING FOR INPUT
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="info-card">
+        <span>01</span>
+        <strong>Detection</strong>
+        <p>Определение типа данных.</p>
+      </div>
+      <div class="info-card">
+        <span>02</span>
+        <strong>Search</strong>
+        <p>Переход к публичным источникам.</p>
+      </div>
+      <div class="info-card">
+        <span>03</span>
+        <strong>Analysis</strong>
+        <p>Проверка результатов.</p>
+      </div>
+    </section>
+
+    <footer>
+      TRACEHUNTER © 2026 · PUBLIC OSINT
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
